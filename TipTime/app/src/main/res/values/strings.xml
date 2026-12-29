@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор чаевых</string>
+    <string name="calculate_tip">Расчёт чаевых</string>
+    <string name="bill_amount">Сумма счёта</string>
+    <string name="tip_percentage">Процент чаевых</string>
+    <string name="round_up_tip">Округлить чаевые</string>
+    <string name="tip_amount">Чаевые: %s</string>
+</resources>
